@@ -1,0 +1,9 @@
+# Kein privates Zeugs hier rein
+*.log
+*.zip
+evidence/
+private/
+*_PRIVATE*
+# OS
+.DS_Store
+Thumbs.db
